@@ -3,7 +3,7 @@
   "plugins": [
     {
       "name": "QQ 音乐",
-      "url": "https://example.com/qq.js",
+      "url": "https://cdn.jsdelivr.net/gh/houzongmini/musicfree-plugins@main/qq-music/qq.js",
       "version": "0.0.1"
     }
   ]
