@@ -1,0 +1,10 @@
+{
+  "desc": "MusicFree 音源插件列表",
+  "plugins": [
+    {
+      "name": "QQ 音乐",
+      "url": "https://example.com/qq.js",
+      "version": "0.0.1"
+    }
+  ]
+}
