@@ -5,6 +5,11 @@
       "name": "QQ 音乐",
       "url": "https://cdn.jsdelivr.net/gh/houzongmini/musicfree-plugins@main/qq-music/qq.js",
       "version": "0.0.1"
+    },
+    {
+      "name": "网易云音乐",
+      "url": "https://cdn.jsdelivr.net/gh/houzongmini/musicfree-plugins@main/netease-music/wangyi.js",
+      "version": "0.0.1"
     }
   ]
 }

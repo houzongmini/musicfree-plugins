@@ -5,6 +5,11 @@
       "name": "QQ 音乐",
       "url": "https://raw.githubusercontent.com/houzongmini/musicfree-plugins/main/qq-music/qq-raw.js",
       "version": "0.0.1"
+    },
+    {
+      "name": "网易云音乐",
+      "url": "https://raw.githubusercontent.com/houzongmini/musicfree-plugins/main/netease-music/wangyi-raw.js",
+      "version": "0.0.1"
     }
   ]
 }
